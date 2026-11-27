@@ -32,9 +32,9 @@ export default {
   social: {
     telegram: "raadnetvpn", //      public channel username
     youtube: "", //        channel handle; empty hides YouTube
-    instagram: "instagram",
-    github: "github",
-    featuredRepo: "docs" //       one of your GitHub repositories to show as a card, "" to hide it
+    instagram: "", //      empty hides Instagram
+    github: "", //         empty hides GitHub
+    featuredRepo: "" //    no featured repository card
   },
 
   // ── Any other link you want ──
@@ -62,7 +62,7 @@ export default {
   sections: {
     videos: false, //        latest YouTube videos
     posts: true, //         latest Telegram channel posts
-    project: true, //       featured GitHub project
+    project: false, //       featured GitHub project
     tip: true, //           Linux tip of the day (edit the tips in public/tips.js)
     guestbook: true,
     map: true, //           visitors globe
