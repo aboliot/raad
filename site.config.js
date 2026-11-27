@@ -1,15 +1,15 @@
-// ─────────────────────────────────────────────────────────────────────────────
+// ─────────────────────────────────────────────────────────────────
 //  This is the only file you need to edit.  تنها فایلی که لازمه تغییر بدی همینه.
 //
 //  - Text with { fa, en } is shown in the matching language.
 //  - Leave a value as "" (empty) to hide that part of the page.
 //  - Never put passwords, tokens or API keys here: this file is public.
 //    Those go in Cloudflare as secrets (see README).
-// ─────────────────────────────────────────────────────────────────────────────
+// ─────────────────────────────────────────────────────────────────
 export default {
   // ── Who you are ──
-  name: "PELAK", //           big title, browser tab, share preview
-  shortName: "Pelak", //          name under the icon when installed on a phone
+  name: "RAADNET", //           big title, browser tab, share preview
+  shortName: "raadnet", //          name under the icon when installed on a phone
   tagline: {
     fa: "اینجا همه‌ی لینک‌ها، ویدیوها و پروژه‌های من یک‌جا جمع شده",
     en: "All my links, videos and projects in one place"
@@ -20,7 +20,7 @@ export default {
   },
   signature: "built with love and caffeine", // small line at the bottom of the side bar
   cardSubtitle: "LINKS · VIDEOS · CODE", //     line on the visitor card image
-  showCredit: true, //            small "made with Pelak" link; false removes it
+  showCredit: false, //            hide the "made with Pelak" credit
 
   // ── Languages ──
   languages: ["fa", "en"], //     ["fa"] or ["en"] for a single language (hides the switch)
@@ -30,8 +30,8 @@ export default {
   // The four big tiles. "telegram", "YouTube"... are only samples: put your own, or "" to hide one.
   // Members / subscribers / stars are fetched automatically.
   social: {
-    telegram: "telegram", //      public channel username
-    youtube: "YouTube", //        channel handle
+    telegram: "raadnetvpn", //      public channel username
+    youtube: "", //        channel handle; empty hides YouTube
     instagram: "instagram",
     github: "github",
     featuredRepo: "docs" //       one of your GitHub repositories to show as a card, "" to hide it
@@ -60,7 +60,7 @@ export default {
 
   // ── Turn parts of the page on / off ──
   sections: {
-    videos: true, //        latest YouTube videos
+    videos: false, //        latest YouTube videos
     posts: true, //         latest Telegram channel posts
     project: true, //       featured GitHub project
     tip: true, //           Linux tip of the day (edit the tips in public/tips.js)
