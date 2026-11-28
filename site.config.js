@@ -76,7 +76,7 @@ export default {
   theme: {
     // null = colours follow the visitor's time of day.
     // For fixed colours: { a1: [47, 139, 255], a2: [139, 92, 246] }  (red, green, blue)
-    accent: null
+    accent: { a1: [168, 85, 247], a2: [124, 58, 237] }
   },
   hubCountry: "DE", //     lines on the globe fly to this country (two-letter code)
   hubLabel: "HQ",
