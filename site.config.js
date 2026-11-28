@@ -43,7 +43,7 @@ export default {
   // color : red,green,blue
   // handle: optional text with a copy button
   links: [
-    { id: "bot", label: { fa: "ربات تلگرام", en: "Telegram Bot" }, url: "https://t.me/raadnetbot", icon: "chat", color: "139,92,246", handle: "" }
+    { id: "bot", label: { fa: "ربات تلگرام", en: "Telegram Bot" }, url: "https://t.me/raadnetbot", icon: "telegram", color: "139,92,246", handle: "" }
   ],
 
   // ── Donation card ──
@@ -76,7 +76,7 @@ export default {
   theme: {
     // null = colours follow the visitor's time of day.
     // For fixed colours: { a1: [47, 139, 255], a2: [139, 92, 246] }  (red, green, blue)
-    accent: { a1: [168, 85, 247], a2: [124, 58, 237] }
+    accent: null
   },
   hubCountry: "DE", //     lines on the globe fly to this country (two-letter code)
   hubLabel: "HQ",

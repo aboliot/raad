@@ -1036,10 +1036,10 @@
 
   // ── time-of-day accent colours (visitor's own clock) ──
   var TOD = {
-    dawn:  { a1: [56, 189, 248], a2: [167, 139, 250] },
+    dawn:  { a1: [56, 189, 248], a2: [196, 181, 253] },
     day:   { a1: [47, 139, 255], a2: [34, 211, 238] },
     dusk:  { a1: [251, 146, 60],  a2: [236, 72, 153] },
-    night: { a1: [47, 139, 255], a2: [139, 92, 246] }
+    night: { a1: [47, 139, 255], a2: [167, 139, 250] }
   };
   function applyTod(){
     var h = new Date().getHours();

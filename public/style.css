@@ -1,11 +1,11 @@
 /* Pelak — Copyright (c) 2026 PDNC. See LICENSE.md and LICENSE-PERMISSIONS.md */
 :root{
   --bg: #050308;
-  --accent-1: #a855f7;
-  --accent-2: #7c3aed;
-  --surface: rgba(168,85,247,0.06);
-  --surface-hover: rgba(168,85,247,0.12);
-  --border: rgba(168,85,247,0.20);
+  --accent-1: #c4b5fd;
+  --accent-2: #a78bfa;
+  --surface: rgba(196,181,253,0.06);
+  --surface-hover: rgba(196,181,253,0.12);
+  --border: rgba(196,181,253,0.20);
   --text: #f5f0ff;
   --muted: #a79fc0;
   --ease: cubic-bezier(.16,.8,.24,1);
@@ -66,7 +66,7 @@ main{
 .lang button:hover{ color: var(--text); }
 .lang button[aria-pressed="true"]{
   color:#fff;
-  background: linear-gradient(135deg, rgba(168,85,247,.6), rgba(139,92,246,.6));
+  background: linear-gradient(135deg, rgba(196,181,253,.6), rgba(139,92,246,.6));
   box-shadow: 0 0 14px rgba(139,92,246,.35);
 }
 
@@ -82,7 +82,7 @@ main{
 }
 .mark-wrap::before{
   content:""; position:absolute; inset:-18px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(139,92,246,0.35), rgba(168,85,247,0.18) 55%, transparent 75%);
+  background: radial-gradient(circle, rgba(139,92,246,0.35), rgba(196,181,253,0.18) 55%, transparent 75%);
   filter: blur(10px);
   animation: glow-breathe 3.6s ease-in-out infinite;
 }
@@ -92,7 +92,7 @@ main{
 }
 .mark-wrap img, .mark-wrap svg{
   position:relative; width:100%; height:100%; object-fit:contain; display:block;
-  filter: drop-shadow(0 6px 18px rgba(168,85,247,0.35));
+  filter: drop-shadow(0 6px 18px rgba(196,181,253,0.35));
   animation: pop-in .9s cubic-bezier(.2,.9,.3,1.2) .05s backwards;
 }
 .mark-wrap::after{
@@ -1073,7 +1073,7 @@ html.booting main, html.booting main *, html.booting main *::before, html.bootin
 .actions #termOpen{
   grid-column: 1 / -1; justify-content: flex-start; padding: .72rem 1rem; font-weight: 600; color: #fff;
   border-color: rgba(139,92,246,.45);
-  background: linear-gradient(135deg, rgba(168,85,247,.16), rgba(139,92,246,.18));
+  background: linear-gradient(135deg, rgba(196,181,253,.16), rgba(139,92,246,.18));
   box-shadow: 0 0 20px rgba(139,92,246,.12);
 }
 .actions #termOpen svg{ width: 18px; height: 18px; }
@@ -1169,13 +1169,13 @@ footer .sig{ display: block; width: 100%; max-width: 340px; margin-inline: auto;
 .mx-top button{ border:1px solid rgba(53,255,122,.5); background: rgba(0,0,0,.5); color:#35ff7a; padding:.4rem .8rem; border-radius:8px; font:inherit; cursor:pointer; }
 
 /* ── visitors map, tip of the day, snake, idle mode ── */
-.wmap{ --c:168,85,247; gap:.8rem; padding:1rem; }
+.wmap{ --c:196,181,253; gap:.8rem; padding:1rem; }
 .wtop{ display:flex; align-items:center; justify-content:space-between; gap:.6rem; flex-wrap:wrap; padding:0 .25rem; }
 .wstat{ direction:ltr; font: 600 .74rem 'JetBrains Mono', monospace; color: var(--muted); }
 .wbody{ display:grid; grid-template-columns:1fr; gap:.9rem; }
 .wcanvas{
   position:relative; width:100%; aspect-ratio: 180 / 71; border-radius:16px; overflow:hidden;
-  background: radial-gradient(120% 100% at 50% 0%, rgba(168,85,247,.08), transparent 70%), rgba(255,255,255,.02);
+  background: radial-gradient(120% 100% at 50% 0%, rgba(196,181,253,.08), transparent 70%), rgba(255,255,255,.02);
   border:1px solid rgba(var(--c),.22);
 }
 .wcanvas canvas{ position:absolute; inset:0; width:100%; height:100%; display:block; }
@@ -1207,7 +1207,7 @@ footer .sig{ display: block; width: 100%; max-width: 340px; margin-inline: auto;
 @media (min-width:1000px){ .wmap.globe .wbody{ grid-template-columns: minmax(0,1.05fr) minmax(0,1fr); } }
 .wseg{ display:flex; gap:2px; padding:2px; border-radius:999px; direction:ltr; background: rgba(255,255,255,.06); border:1px solid var(--border); }
 .wseg button{ border:0; background:transparent; color: var(--muted); cursor:pointer; padding:4px 11px; border-radius:999px; font-size:.85rem; line-height:1.2; }
-.wseg button[aria-pressed="true"]{ color:#fff; background: linear-gradient(135deg, rgba(168,85,247,.55), rgba(139,92,246,.55)); }
+.wseg button[aria-pressed="true"]{ color:#fff; background: linear-gradient(135deg, rgba(196,181,253,.55), rgba(139,92,246,.55)); }
 .wchips{ display:flex; gap:.5rem; flex-wrap:wrap; padding:0 .25rem; }
 .wchip{
   display:inline-flex; align-items:baseline; gap:.4rem; padding:.3rem .8rem; border-radius:999px; font-size:.78rem; color:#c9d1db;
