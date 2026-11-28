@@ -66,7 +66,7 @@ export default {
     guestbook: true,
     map: true, //           visitors globe
     snake: true, //         snake game with a shared leaderboard
-    terminal: true,
+    terminal: false,
     achievements: true,
     visitorCard: true,
     qr: true
