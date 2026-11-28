@@ -43,8 +43,7 @@ export default {
   // color : red,green,blue
   // handle: optional text with a copy button
   links: [
-    { id: "bot", label: { fa: "ربات تلگرام", en: "Telegram Bot" }, url: "https://t.me/raadnetbot", icon: "chat", color: "139,92,246", handle: "@raadnetbot" },
-    { id: "email", label: { fa: "ایمیل", en: "Email" }, url: "mailto:hello@example.com", icon: "mail", color: "74,222,128", handle: "hello@example.com" }
+    { id: "bot", label: { fa: "ربات تلگرام", en: "Telegram Bot" }, url: "https://t.me/raadnetbot", icon: "chat", color: "139,92,246", handle: "" }
   ],
 
   // ── Donation card ──
