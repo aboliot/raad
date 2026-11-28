@@ -48,12 +48,12 @@ export default {
 
   // ── Donation card ──
   donate: {
-    enabled: false,
+    enabled: true,
     title: { fa: "حمایت از من", en: "Support me" },
     goalName: { fa: "تجهیزات جدید", en: "New gear" }, // Reymit's own goal name wins when connected
     goal: 10000000, //            goal amount
     currency: { fa: "تومان", en: "Toman" },
-    button: { label: { fa: "حمایت", en: "Donate" }, url: "https://example.com/donate" }, // url "" hides the button
+    button: { label: { fa: "حمایت", en: "Donate" }, url: "https://reymit.ir/raadnet" }, // url "" hides the button
     crypto: { label: { fa: "کریپتو ⚡", en: "Crypto ⚡" }, url: "" }
   },
 
