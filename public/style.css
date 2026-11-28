@@ -95,6 +95,13 @@ main{
   filter: drop-shadow(0 6px 18px rgba(47,139,255,0.35));
   animation: pop-in .9s cubic-bezier(.2,.9,.3,1.2) .05s backwards;
 }
+.mark-wrap::after{
+  content:""; position:absolute; inset:-7px; border-radius:50%;
+  padding:3px; pointer-events:none;
+  background: conic-gradient(from 210deg, #1E96C8, #2AABEE, #56CCF2, #2AABEE, #1E96C8);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+}
 h1{
   font-family: 'Rajdhani', 'Vazirmatn', sans-serif;
   font-size: 2.05rem; font-weight: 700; margin: 0 0 .8rem;
