@@ -63,7 +63,7 @@ export default {
     videos: false, //        latest YouTube videos
     posts: true, //         latest Telegram channel posts
     project: false, //       featured GitHub project
-    tip: true, //           Linux tip of the day (edit the tips in public/tips.js)
+    tip: false, //           Linux tip of the day (edit the tips in public/tips.js)
     guestbook: true,
     map: true, //           visitors globe
     snake: true, //         snake game with a shared leaderboard
