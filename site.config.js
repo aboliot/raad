@@ -11,8 +11,8 @@ export default {
   name: "RAADNET", //           big title, browser tab, share preview
   shortName: "raadnet", //          name under the icon when installed on a phone
   tagline: {
-    fa: "اینجا همه‌ی لینک‌ها، ویدیوها و پروژه‌های من یک‌جا جمع شده",
-    en: "All my links, videos and projects in one place"
+    fa: "اینجا همه‌ی لینک‌های ما جمع شده",
+    en: "All our links in one place"
   },
   description: {
     fa: "لینک‌ها، ویدیوها و پروژه‌های من",
